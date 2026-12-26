@@ -1,0 +1,12 @@
+# Build outputs
+build/
+*.apk
+*.idsig
+*.dex
+*.class
+
+# Signing keys and local environment
+*.keystore
+*.jks
+local.properties
+.env
